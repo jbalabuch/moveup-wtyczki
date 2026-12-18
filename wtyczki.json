@@ -78,13 +78,13 @@
   },
   "moveup-zywienie": {
     "name": "moveUP – Żywienie dla zdrowia",
-    "version": "0.7.2",
-    "package": "https://raw.githubusercontent.com/jbalabuch/moveup-wtyczki/main/paczki/moveup-zywienie-0.7.2.zip",
+    "version": "0.7.3",
+    "package": "https://raw.githubusercontent.com/jbalabuch/moveup-wtyczki/main/paczki/moveup-zywienie-0.7.3.zip",
     "requires": "6.2",
     "requires_php": "7.4",
     "tested": "7.1",
     "date": "2026-12-18",
     "description": "Cała podstrona „Żywienie dla zdrowia” wymagana rozporządzeniem MZ z 12.12.2025: wstęp, rodzaje diet, materiały edukacyjne, wyniki badań posiłków, jadłospisy w PDF i zgłaszanie uwag. Sekcje włącza się, nazywa i przestawia w panelu – treść strony zostaje nietknięta. Wygląd bierze się z motywu. Przycisk „Utwórz podstronę” zakłada stronę i dopisuje ją do menu.",
-    "changelog": "0.7.2 (2026-12-18): Pierwsze wydanie: podstrona „Żywienie dla zdrowia” z panelu – nagłówek z grafiką, diety z katalogu z ikonami i kolejnością, jadłospisy w PDF (karta + zwijane archiwum), materiały edukacyjne, wyniki badań, zgłaszanie uwag; wygląd z motywu, tworzenie strony i wpis do menu.\n\n"
+    "changelog": "0.7.3 (2026-12-18): Ikony diet i jadłospisu domyślnie bez tła – większe i cieńsze, jak ikony w treści Kadence; w Żywienie → Wygląd → Tło ikon do wyboru koło albo kwadrat.\n\n0.7.2 (2026-12-18): Pierwsze wydanie: podstrona „Żywienie dla zdrowia” z panelu – nagłówek z grafiką, diety z katalogu z ikonami i kolejnością, jadłospisy w PDF (karta + zwijane archiwum), materiały edukacyjne, wyniki badań, zgłaszanie uwag; wygląd z motywu, tworzenie strony i wpis do menu.\n\n"
   }
 }
